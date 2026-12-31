@@ -7,7 +7,7 @@ categories:
   - entering the industry
   - Animations
   - best practices
-published: True
+published: False
 ---
 ## Table of Contents
 
