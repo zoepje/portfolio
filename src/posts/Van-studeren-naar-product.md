@@ -5,7 +5,7 @@ date: '2024-05-24'
 categories:
   - we love web
   - Entering the Industry
-published: True
+published: False
 ---
 
 ## Table of Contents
