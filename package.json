@@ -30,6 +30,9 @@
 		"vite": "^5.0.3"
 	},
 	"type": "module",
+	"engines": {
+		"node": ">=26"
+	},
 	"dependencies": {
 		"@fontsource/jetbrains-mono": "^5.0.21",
 		"@fontsource/manrope": "^5.0.21",
